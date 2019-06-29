@@ -78,7 +78,7 @@ test the virtual environment
 $. furry-poly-memory/bin/activate
 (furry-poly-memory) $
 ```
-Note that the name of the virtual environment is now written before the prompt.
+Note that the name of the virtual environment is now written in the shell prompt.
 
 Deactivate the virtual environment with `deactivate`
 
