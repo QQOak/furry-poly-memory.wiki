@@ -25,7 +25,7 @@ Installing collected packages: virtualenv
 Successfully installed virtualenv-16.6.1
 ```
 
-There was a message about the PATH so uninstall and reinstall as sudo
+There was an error message (red in original output) about the PATH. It's unfortunate but we can correct this by uninstalling virtualenv as a user and reinstalling it globally with sudo
 
 ```
 $python3 -m pip uninstall virtualenv
