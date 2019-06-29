@@ -25,7 +25,27 @@ Installing collected packages: virtualenv
 Successfully installed virtualenv-16.6.1
 ```
 
-There was a message about the PATH we may need to remember
+There was a message about the PATH so uninstall and reinstall as sudo
+
+```
+$python3 -m pip uninstall virtualenv
+Uninstalling virtualenv-16.6.1
+  Would remove
+  .....
+Proceed(y/n)? y
+  Successfully uninstalled virtualenv-16.6.1
+```
+have another go as sudo:
+```
+$sudo python3 -m pip install virtualenv
+Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple
+Collecting virtualenv
+  .....
+Installing collected packages: virtualenv
+Successfully installed virtualenv-16.6.1
+```
+
+no message this time, we're good to go.
 
 ## VirtualEnvWrapper
 
