@@ -12,8 +12,7 @@ In this case, pip3 18.1 was already installed as part of Raspian June 2019
 
 # Virtual Environment
 
-## virtualenv
-### Install virtualenv
+## Install virtualenv
 ```
 $ python3 -m pip install virtualenv
 Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple
@@ -59,7 +58,7 @@ $ virtualenv --version
 ```
 
 
-### Create virtual environment
+## Create virtual environment
 I'm using a ~/Projects folder for all my projects, makes sense to create a virtual environment folder in there as well.
 ```
 $ mkdir virtualenvs
@@ -82,6 +81,18 @@ Note that the name of the virtual environment is now written in the shell prompt
 
 Deactivate the virtual environment with `deactivate`
 
+
+## Depdendencies
+Create a list of dependencies:
+**Make sure you do this each time to you install a package.**
+```
+python3 -m pip freeze > requirements.txt
+```
+
+Install or update these dependencies in your environment
+```
+python3 -m pip install -r requirements.txt
+```
 
 ## venv
 STOP PRESS.
