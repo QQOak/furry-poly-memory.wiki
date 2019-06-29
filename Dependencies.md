@@ -12,8 +12,8 @@ In this case, pip3 18.1 was already installed as part of Raspian June 2019
 
 # Virtual Environment
 
-## VirtualEnv
-Install virtualenv
+## virtualenv
+### Install virtualenv
 ```
 $ python3 -m pip install virtualenv
 Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple
@@ -25,7 +25,14 @@ Installing collected packages: virtualenv
 Successfully installed virtualenv-16.6.1
 ```
 
-There was an error message (red in original output) about the PATH. It's unfortunate but we can correct this by uninstalling virtualenv as a user and reinstalling it globally with sudo
+There was an error message (red in original output) about the PATH.  We can confirm the installation failed with
+
+```
+$ virtualenv --version
+bash: virtualenv: command not found
+```
+
+It's unfortunate but we can correct this by uninstalling virtualenv as a user and reinstalling it globally with sudo
 
 ```
 $python3 -m pip uninstall virtualenv
@@ -45,7 +52,36 @@ Installing collected packages: virtualenv
 Successfully installed virtualenv-16.6.1
 ```
 
-no message this time, we're good to go.
+no message this time, we're good to go.  Check with
+```
+$ virtualenv --version
+16.6.1
+```
+
+
+### Create virtual environment
+I'm using a ~/Projects folder for all my projects, makes sense to create a virtual environment folder in there as well.
+```
+$ mkdir virtualenvs
+$ cd virtualenvs
+$ virtualenvs furry-poly-memory
+Using base prefix '/usr'
+New python executable in /home/pi/Projects/virtualenvs/furry-poly-memory/bin/python3
+Also creating executable in /home/pi/Projects/virtualenvs/furry-poly-memory/bin/python
+Installing setuptools, pip, wheel...
+done.
+```
+
+
+test the virtual environment
+```
+$. furry-poly-memory/bin/activate
+(furry-poly-memory) $
+```
+Note that the name of the virtual environment is now written before the prompt.
+
+Deactivate the virtual environment with `deactivate`
+
 
 ## VirtualEnvWrapper
 
