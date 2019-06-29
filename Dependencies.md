@@ -83,6 +83,15 @@ Note that the name of the virtual environment is now written before the prompt.
 Deactivate the virtual environment with `deactivate`
 
 
+## venv
+STOP PRESS.
+Just found out about venv.  Works with python 3.3 out of the box.
+TODO:
+Test this next time i build from scratch
+```
+$python3 -m venv furry-poly-memory
+```
+
 ## VirtualEnvWrapper
 
 
