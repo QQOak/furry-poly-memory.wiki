@@ -1,4 +1,7 @@
 # Package Management
+The following has been done on the Raspian 2019-07-10 build.
+
+
 ## pip 3
 
 to check the version of pip on your distribution, 
@@ -8,7 +11,7 @@ $ pip3 -V
 pip 18.1 from /usr/lib/python3/dist-packages/pip (python 3.7)
 ```
 
-In this case, pip3 18.1 was already installed as part of Raspian June 2019
+In this case, pip3 18.1 was already installed in the Raspberry Pi image.
 
 # Virtual Environment
 
@@ -58,7 +61,7 @@ $ virtualenv --version
 ```
 
 
-## Create virtual environment
+## (DEPRICATED, DO THIS FROM VIRTUALENVWRAPPER) Create virtual environment
 I'm using a ~/Projects folder for all my projects, makes sense to create a virtual environment folder in there as well.
 ```
 $ mkdir virtualenvs
@@ -104,6 +107,14 @@ $python3 -m venv furry-poly-memory
 ```
 
 ## VirtualEnvWrapper
+
+Install virtualenvwrapper from pip3
+```
+sudo pip3 install virtualenvwrapper
+```
+
+
+add `source /usr/local/bin/virtualenvwrapper.sh` to your shell startup file
 
 
 # Game Controler 
