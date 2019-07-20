@@ -4,7 +4,7 @@
 to check the version of pip on your distribution, 
 
 ```
-$ pip -V
+$ pip3 -V
 pip 18.1 from /usr/lib/python3/dist-packages/pip (python 3.7)
 ```
 
