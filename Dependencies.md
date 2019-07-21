@@ -16,49 +16,56 @@ In this case, pip3 18.1 was already installed in the Raspberry Pi image.
 # Virtual Environment
 
 ## Install virtualenv
+Unfortunately, we need to install this as Sudo
 ```
-$ python3 -m pip install virtualenv
+$ sudo python3 -m pip install virtualenv
 Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple
 Collecting virtualenv
+  .....
+Installing collected packages: virtualenv
+Successfully installed virtualenv-16.6.1
+```
+Check with
+```
+$ virtualenv --version
+16.6.1
+```
+Installation was successful.
+
+If you get
+```
+$ virtualenv --version
+bash: virtualenv: command not found
+```
+then you didn't use sudo and may have seen this during installation...
+```
   .....
 Installing collected packages: virtualenv
   The script virtualenv is installed on '/home/pi/.local/bin' which is not on PATH
   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
 Successfully installed virtualenv-16.6.1
 ```
-
 There was an error message (red in original output) about the PATH.  We can confirm the installation failed with
+Correct this by uninstalling virtualenv as a user and reinstalling it globally with sudo
 
 ```
-$ virtualenv --version
-bash: virtualenv: command not found
-```
-
-It's unfortunate but we can correct this by uninstalling virtualenv as a user and reinstalling it globally with sudo
-
-```
-$python3 -m pip uninstall virtualenv
+$ python3 -m pip uninstall virtualenv
 Uninstalling virtualenv-16.6.1
   Would remove
   .....
 Proceed(y/n)? y
   Successfully uninstalled virtualenv-16.6.1
 ```
-have another go as sudo:
+
+
+
+## Install VirtualEnvWrapper
+
+Install virtualenvwrapper from pip3
 ```
-$sudo python3 -m pip install virtualenv
-Looking in indexes: https://pypi.org/simple, https://www.piwheels.org/simple
-Collecting virtualenv
-  .....
-Installing collected packages: virtualenv
-Successfully installed virtualenv-16.6.1
+sudo pip3 install virtualenvwrapper
 ```
 
-no message this time, we're good to go.  Check with
-```
-$ virtualenv --version
-16.6.1
-```
 
 
 ## (DEPRICATED, DO THIS FROM VIRTUALENVWRAPPER) Create virtual environment
@@ -104,13 +111,6 @@ TODO:
 Test this next time i build from scratch
 ```
 $python3 -m venv furry-poly-memory
-```
-
-## VirtualEnvWrapper
-
-Install virtualenvwrapper from pip3
-```
-sudo pip3 install virtualenvwrapper
 ```
 
 
