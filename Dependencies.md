@@ -61,12 +61,18 @@ Proceed(y/n)? y
 
 ## Install VirtualEnvWrapper
 
-Install virtualenvwrapper from pip3
+Install virtualenvwrapper using pip
 ```
-sudo pip3 install virtualenvwrapper
+$sudo python3 -m pip install virtualenvwrapper
 ```
 
-
+Then add the following to your ~/.bashrc
+```
+export WORKON_HOME=$HOME/.virtualenvs
+export PROJECT_HOME=$HOME/Projects
+export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+source /usr/local/bin/virtualenvwrapper.sh
+```
 
 ## Using virtual environments
 
