@@ -76,6 +76,14 @@ source /usr/local/bin/virtualenvwrapper.sh
 
 ## Using virtual environments
 
+```
+mkvirtualenv furry-poly-memory
+```
+
+navigte to furry poly memory (after cloning)
+```
+setvirtualenvproject
+```
 
 
 Create a list of dependencies:
