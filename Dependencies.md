@@ -68,31 +68,10 @@ sudo pip3 install virtualenvwrapper
 
 
 
-## (DEPRICATED, DO THIS FROM VIRTUALENVWRAPPER) Create virtual environment
-I'm using a ~/Projects folder for all my projects, makes sense to create a virtual environment folder in there as well.
-```
-$ mkdir virtualenvs
-$ cd virtualenvs
-$ virtualenvs furry-poly-memory
-Using base prefix '/usr'
-New python executable in /home/pi/Projects/virtualenvs/furry-poly-memory/bin/python3
-Also creating executable in /home/pi/Projects/virtualenvs/furry-poly-memory/bin/python
-Installing setuptools, pip, wheel...
-done.
-```
+## Using virtual environments
 
 
-test the virtual environment
-```
-$. furry-poly-memory/bin/activate
-(furry-poly-memory) $
-```
-Note that the name of the virtual environment is now written in the shell prompt.
 
-Deactivate the virtual environment with `deactivate`
-
-
-## Depdendencies
 Create a list of dependencies:
 **Make sure you do this each time to you install a package.**
 ```
