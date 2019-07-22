@@ -1,4 +1,3 @@
-# Gamepad control schemes
 Format of data to be sent down the i<sup>2</sup>c channel.
 Goals here are to keep the amount of data sent to a minimum, so the following descisions have been made.
 * Analogue sticks and triggers (axes) have been reduced to 8bit integers down from 16 bit.  127/8 values for direction still seems like it will be enough for the current project.  *Possible revisions could include providing a vector and magnitude as two 8 bit signed integers.*
